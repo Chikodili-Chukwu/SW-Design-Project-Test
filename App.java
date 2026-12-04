@@ -1,4 +1,5 @@
 This is Rebecca editing a file.
+Now I'm editing again!
 line 1
 line 2
 line 3
